@@ -1,32 +1,26 @@
-<div align="center">
-  <img src="https://nexuscore-web.vercel.app/assets/logo.jpg" alt="NexusCore Logo" width="80" style="border-radius: 12px; margin-bottom: 20px;" />
-  <h1 align="center">NexusCore / Zach</h1>
-  <p align="center">
-    <em>Building production-grade architecture for autonomous software.</em>
-  </p>
-  <div align="center">
-    <a href="https://nexuscore-web.vercel.app" target="_blank"><img src="https://img.shields.io/badge/Website-09090b?style=for-the-badge&logo=vercel&logoColor=fafafa" alt="Website" /></a>
-    <a href="https://shadowcraft41.gumroad.com" target="_blank"><img src="https://img.shields.io/badge/Store-09090b?style=for-the-badge&logo=gumroad&logoColor=fafafa" alt="Gumroad" /></a>
-    <a href="https://twitter.com/Vendex332185" target="_blank"><img src="https://img.shields.io/badge/X-09090b?style=for-the-badge&logo=x&logoColor=fafafa" alt="X (Twitter)" /></a>
-  </div>
-</div>
+# 👋 Hi, I'm Zach
+
+Building elite developer tools under the **ShadowCraft** brand.
+
+## 🛠️ My Developer Tools
+
+| Tool | Price | Link |
+|------|-------|------|
+| **Cursor Rules CLI Generator** | $1 | [Get it →](https://shadowcraft41.gumroad.com/l/glsarn) |
+| **PyReview — Python Security Analyzer** | $5 | [Get it →](https://shadowcraft41.gumroad.com/l/yeztiz) |
+| **Claude & Codex Prompt Toolkit** | $9+ | [Get it →](https://shadowcraft41.gumroad.com/l/dhsayw) |
+| **Context Engineering Kit** | $19 | [Get it →](https://shadowcraft41.gumroad.com/l/mgncch) |
+| **MCP Server Toolkit** | $19 | [Get it →](https://shadowcraft41.gumroad.com/l/stqlrk) |
+| **AI Code Refactoring Engine** | $19 | [Get it →](https://shadowcraft41.gumroad.com/l/wwzkyj) |
+| **Full-Stack SaaS Starter Kit** | $29 | [Get it →](https://shadowcraft41.gumroad.com/l/grbwc) |
+| **AI Agent Orchestration Kit** | $29 | [Get it →](https://shadowcraft41.gumroad.com/l/abusd) |
+| **Cursor AI Mastery (50 Rules)** | $29 | [Get it →](https://shadowcraft41.gumroad.com/l/dsavs) |
+| **Multi-Agent RAG Ops Kit** | $29 | [Get it →](https://shadowcraft41.gumroad.com/l/xmzthq) |
+
+## 🏪 [Browse the Full Storefront →](https://zachdreamz.github.io/store-assets/storefront_hub.html)
+
+Every kit includes a **1-prompt AI setup guide** — paste it into Claude or Cursor and the entire project bootstraps itself.
 
 ---
 
-### 🚀 Flagship Architecture
-
-- **[NexusCore Platform](https://nexuscore-web.vercel.app)** — The foundation for autonomous agents.
-- **[Agent API Gateway](https://agentapigw.dpdns.org/)** — Server-side rendered API gateway for MCP and LLMs.
-- **[Context Engineering Kit](https://shadowcraft41.gumroad.com/l/dsavs)** — Advanced memory and RAG architecture for AI systems.
-- **[StatusPlate](https://statusplate.agentapigw.dpdns.org/p/statusplate)** — Instant, zero-config uptime monitoring & status pages.
-
-### ⚙️ Core Stack
-
-`Python` `TypeScript` `FastAPI` `React` `Vite` `Three.js` `Playwright` `Shadcn/ui`
-
----
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=zachdreamz&show_icons=true&hide_border=true&bg_color=09090b&text_color=fafafa&icon_color=a1a1aa&title_color=fafafa" alt="GitHub Stats" />
-</div>
-
+*Built with strict Shadcn UI principles. Zero AI slop. Pure architectural precision.*
