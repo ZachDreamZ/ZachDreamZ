@@ -25,7 +25,3 @@ Building elite developer tools under the **ShadowCraft** brand.
 ## 🏪 [Browse the Full Storefront →](https://zachdreamz.github.io/store-assets/storefront_hub.html)
 
 Every kit includes a **1-prompt AI setup guide** — paste it into Claude or Cursor and the entire project bootstraps itself.
-
----
-
-*Built with strict Shadcn UI principles. Zero AI slop. Pure architectural precision.*
